@@ -1,0 +1,18 @@
+# ===== Apple 隐私保护 =====
+
+# 已明确标注为诊断/分析用途
+DOMAIN,metrics.icloud.com,REJECT
+DOMAIN,iphonesubmissions.apple.com,REJECT
+
+# Apple 广告服务
+DOMAIN,iad.apple.com,REJECT
+DOMAIN,iadsdk.apple.com,REJECT
+DOMAIN,api-adservices.apple.com,REJECT
+DOMAIN,searchads.apple.com,REJECT
+
+# ===== 保留 iCloud、查找、推送 =====
+# 不添加针对以下域名的 REJECT
+# *.icloud.com
+# *.apple-cloudkit.com
+# *.icloud-content.com
+# *.push.apple.com
