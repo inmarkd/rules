@@ -6,3 +6,6 @@ DOMAIN-SUFFIX,admusicpic.music.126.net
 DOMAIN-SUFFIX,httpdns.n.netease.com
 DOMAIN-SUFFIX,httpdns.music.163.com
 DOMAIN-SUFFIX,iad.g.163.com
+# 网易云音乐广告接口
+DOMAIN,interface.music.163.com,REJECT
+DOMAIN-SUFFIX,163jiasu.com,REJECT
